@@ -17,6 +17,7 @@ A full-stack pizza ordering application built with the **MEAN stack** (MongoDB, 
 - [Data Models](#data-models)
 - [Application Pages](#application-pages)
 - [Key Design Decisions](#key-design-decisions)
+- [Screenshots](#screenshots)
 - [Known Limitations](#known-limitations)
 - [Future Improvements](#future-improvements)
 
